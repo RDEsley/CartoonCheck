@@ -173,3 +173,18 @@ reproduce those rules works.
 
 [MIT](LICENSE). Copyright 2026 Richard Oliveira. The bundled Nunito Sans font
 is licensed under the [SIL Open Font License](src/assets/fonts/OFL.txt).
+
+---
+
+<div align="center">
+
+<a href="https://github.com/RDEsley"><img src="https://github.com/RDEsley.png?size=200" width="100" alt="Richard Oliveira"></a>
+
+**Richard Oliveira**<br>
+Full Stack Developer · Founder of [Fate Eight Tech](https://fateeight.com.br)
+
+[GitHub](https://github.com/RDEsley) · [LinkedIn](https://linkedin.com/in/richardesley) · [Portfolio](https://richardesley.dev)
+
+<sub>Made in Brasília, Brazil</sub>
+
+</div>
